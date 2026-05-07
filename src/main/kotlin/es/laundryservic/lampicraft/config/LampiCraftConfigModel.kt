@@ -13,10 +13,10 @@ class LampiCraftConfigModel {
     var my_device_id: String = "b827eb8c5d37"
 
     @JvmField
-    var username: String? = "admin"
+    var username: String? = ""
 
     @JvmField
-    var password: String? = "iot12345"
+    var password: String? = ""
 
     @JvmField
     var mqtt_url: String = "tcp://lampi.laundryservic.es:50001"
