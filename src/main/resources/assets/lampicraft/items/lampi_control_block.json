@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "lampicraft:block/lampi_control_block"
+  }
+}

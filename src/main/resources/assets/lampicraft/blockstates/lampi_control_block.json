@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "" : {
+      "model": "lampicraft:block/lampi_control_block"
+    },
+    "activated=false": {
+      "model": "lampicraft:block/lampi_control_block"
+    },
+    "activated=true": {
+      "model": "lampicraft:block/lampi_control_block"
+    }
+  }
+}

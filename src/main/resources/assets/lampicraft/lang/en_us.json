@@ -1,0 +1,14 @@
+{
+  "block.lampicraft.lampi_control_block": "LAMPI Control Block",
+  "text.lampicraft.config.effective_range": "Control Block Effective Range: ",
+  "text.lampicraft.config.mode": "Mode: %s",
+  "text.lampicraft.config.save": "Save",
+  "text.lampicraft.config.cancel": "Cancel",
+  "text.lampicraft.config.mode.lampi_to_minecraft": "LAMPI -> Minecraft",
+  "text.lampicraft.config.mode.minecraft_to_lampi": "Minecraft -> LAMPI",
+  "text.config.lampicraft.option.enable": "Enable",
+  "text.config.lampicraft.option.my_device_id": "Device ID:",
+  "text.config.lampicraft.option.username": "Username:",
+  "text.config.lampicraft.option.password": "Password:",
+  "text.config.lampicraft.option.mqtt_url": "MQTT URL:"
+}

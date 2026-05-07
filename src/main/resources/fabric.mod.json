@@ -1,0 +1,51 @@
+{
+	"schemaVersion": 1,
+	"id": "lampicraft",
+	"version": "${version}",
+	"name": "LAMPIcraft",
+	"description": "Bidirectional control between LAMPI and Minecraft.",
+	"authors": [
+		"Eddie Rodriguez"
+	],
+	"contact": {
+		"homepage": "https://laundryservic.es/",
+		"sources": "https://github.com/lndrysrvcs/LAMPIcraft"
+	},
+	"license": "GPL-3.0-or-later",
+	"icon": "assets/lampicraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "es.laundryservic.lampicraft.LAMPIcraft",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "es.laundryservic.lampicraft.LAMPIcraftClient",
+				"adapter": "kotlin"
+			}
+		],
+		"fabric-datagen": [
+			{
+				"value": "es.laundryservic.lampicraft.LAMPIcraftDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"lampicraft.mixins.json",
+		{
+			"config": "lampicraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": ">=0.144.0+26.1",
+		"fabric-language-kotlin": ">=1.13.9+kotlin.2.3.10"
+	}
+}
